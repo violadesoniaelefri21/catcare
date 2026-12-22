@@ -1,0 +1,24 @@
+SPDPK - Sistem Pakar Diagnosis Penyakit Kucing (PHP + MySQL, Forward Chaining)
+
+CARA MENJALANKAN
+1. Install XAMPP, buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
+2. Salin folder "catcare" ke C:\xampp\htdocs\
+3. Buka http://localhost/phpmyadmin > tab Import > pilih catcare\database\catcare.sql > Go.
+4. Pengguna : http://localhost/catcare/
+   Admin    : http://localhost/catcare/admin/login.php
+   Username : admin    Password : admin123   (ganti di menu Pengaturan)
+
+MENGEDIT DENGAN NOTEPAD++
+Buka file .php / .css / .sql, simpan dengan encoding UTF-8 (tanpa BOM), lalu refresh browser.
+
+STRUKTUR FOLDER
+config/koneksi.php  : pengaturan database
+inc/fungsi.php      : fungsi umum dan algoritma forward_chaining()
+inc/layout.php      : sidebar, header, kartu hasil
+admin/              : halaman administrator
+assets/             : style.css dan gambar (dipotong dari desain)
+database/catcare.sql  : database (import ulang akan menghapus data lama)
+
+PENTING
+Data penyakit, gejala, dan aturan adalah CONTOH, belum divalidasi pakar.
+Validasi dengan dokter hewan sebelum dipakai atau dicantumkan di laporan.
